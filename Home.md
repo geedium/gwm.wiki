@@ -6,7 +6,7 @@ _GWM_
         3. [Auth]()
     2. _Models_
     3. _Exceptions_
-        1. [Basic]()
+        1. [Basic](/wiki/Core#basic)
     4. _Models_
         1. [Article]()
         2. [User]()
