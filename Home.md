@@ -19,6 +19,7 @@ _GWM_
     - [Plugin]()
     - [Reader]()
     - [Request]()
+    - [Excel]()
     - [Response]()
     - [Router]()
     - [Schema]()
