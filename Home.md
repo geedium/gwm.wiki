@@ -1,28 +1,14 @@
-_GWM_
-- __[Core]()__
-    1. _Controllers_
-        1. [Home]()
-        2. [Dashboard]()
-        3. [Auth]()
-    2. _Models_
-    3. _Exceptions_
-        1. [Basic](Core#basic)
-    4. _Models_
-        1. [Article]()
-        2. [User]()
-    5. _Utils_
-    6. _Readers_
-        1. [~~DOM~~]()
-    - [Annotations]()
-    - [Bootstrap]()
-    - [Distributor]()
-    - [Plugin]()
-    - [Reader]()
-    - [Request]()
-    - [Excel]()
-    - [Response]()
-    - [Router]()
-    - [Schema]()
-    - [Session]()
-    - [Utils]()
-    - [XML]()
+# .env
+DB_DRIVER=""
+DB_HOST=""
+DB_USERNAME=""
+DB_PASSWORD=""
+DB_NAME=""
+DB_PREFIX=""
+HTTP_AUTH_USER=""
+HTTP_AUTH_PASS=""
+STRIPE_SECRET_KEY=""
+STRIPE_PUBLISHABLE_KEY=""
+MAIL_SMTP_USER=""
+MAIL_SMTP_PASS=""
+TEBEX_SERVER_KEY=""
